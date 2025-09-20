@@ -1,0 +1,368 @@
+/* 🎨 GLOBAL STYLES */
+:root {
+  --maroon: #800020;
+  --gold: #FFD700;
+  --cream: #FFF9F0;
+  --dark: #222;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--dark);
+  background: white;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+}
+
+/* 🎯 HEADER */
+.header {
+  background: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--maroon);
+}
+
+.nav a {
+  margin: 0 0.8rem;
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav a:hover {
+  color: var(--maroon);
+}
+
+.icons span {
+  margin-left: 1rem;
+  cursor: pointer;
+}
+
+/* 🖼️ HERO */
+.hero {
+  background: linear-gradient(rgba(128,0,32,0.8), rgba(128,0,32,0.8)), url('https://via.placeholder.com/1200x600') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 8rem 1rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.btn-primary {
+  background: var(--gold);
+  color: var(--maroon);
+  border: none;
+  padding: 0.8rem 2rem;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: transform 0.3s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+}
+
+/* 🔥 PRODUCTS */
+.section-title {
+  text-align: center;
+  margin: 3rem 0 2rem;
+  color: var(--maroon);
+  font-size: 2rem;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.product-card {
+  background: var(--cream);
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.price {
+  font-weight: 700;
+  color: var(--maroon);
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+.rating {
+  color: gold;
+  margin-bottom: 1rem;
+}
+
+.btn-add {
+  background: var(--maroon);
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* 🎁 PROMO BANNER */
+.promo-banner {
+  background: linear-gradient(90deg, var(--maroon), #a00030);
+  color: var(--gold);
+  text-align: center;
+  padding: 1.5rem;
+  font-weight: 600;
+}
+
+.promo-banner .btn-secondary {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--maroon);
+  padding: 0.5rem 1.5rem;
+  margin-left: 1rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* 👟 CATEGORY TILES */
+.category-section {
+  padding: 4rem 0;
+}
+
+.category-section .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.category-tile {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.category-tile img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.category-tile:hover img {
+  transform: scale(1.05);
+}
+
+.category-tile h3 {
+  position: absolute;
+  bottom: 70px;
+  left: 0;
+  right: 0;
+  color: white;
+  text-align: center;
+  font-size: 1.5rem;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+.btn-outline {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: transparent;
+  border: 2px solid var(--gold);
+  color: var(--gold);
+  padding: 0.5rem 1.5rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn-outline:hover {
+  background: var(--gold);
+  color: var(--maroon);
+}
+
+/* 📰 NEWSLETTER */
+.newsletter {
+  background: var(--cream);
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.newsletter-form {
+  display: flex;
+  max-width: 500px;
+  margin: 2rem auto;
+  gap: 0.5rem;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.newsletter-form button {
+  padding: 0 1.5rem;
+}
+
+.small {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* 💬 WHATSAPP BUTTON */
+.whatsapp-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  z-index: 999;
+}
+
+/* 📱 FOOTER */
+.footer {
+  background: var(--dark);
+  color: white;
+  padding: 4rem 0 2rem;
+}
+
+.footer .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.footer h4 {
+  color: var(--gold);
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.footer ul {
+  list-style: none;
+}
+
+.footer ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer ul li a:hover {
+  color: var(--gold);
+}
+
+.socials a {
+  margin-right: 1rem;
+  color: var(--gold);
+  text-decoration: none;
+}
+
+.footer p {
+  margin-top: 1rem;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+  .header .container {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .nav {
+    order: 3;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav a {
+    margin: 0 0.5rem;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form button {
+    width: 100%;
+    padding: 1rem;
+  }
+}
